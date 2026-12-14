@@ -1,5 +1,5 @@
 /* 피치캔디 service worker: network first, cache fallback (offline ready) */
-const CACHE_NAME = "peachcandy-v1";
+const CACHE_NAME = "peachcandy-v2";
 const PRECACHE_URLS = [
   "./",
   "./index.html",
